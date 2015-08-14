@@ -32,4 +32,12 @@ Step 6) Go into the .jshintrc file and next to “unused” change the value to 
 	"unused"	:  false,
 ```
 
+Now that we've made those changes let's run the code in Code Climate to make sure there it's error free!
+
+Step 7) Push the file up to the repo.
+
+Step 8) Go to Code Climate and refresh the page. In the upper right hand corner, you should see the SHA. Click the "refresh" button next to the SHA to manually trigger a new analysis.
+
+
+
 
