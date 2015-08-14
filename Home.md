@@ -44,7 +44,7 @@ Go into the .jshintrc file and next to “unused” change the value to “false
 	"unused"	:  false,
 ```
 
-Now that we've made those changes let's run the code in Code Climate to make sure there it's error free!
+Now that we've made those changes let's run the code in Code Climate to make sure that it's error free!
 
 ### Step 7
 
