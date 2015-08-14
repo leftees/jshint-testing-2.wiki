@@ -36,6 +36,8 @@ To do this, go back into the .jshintrc file, and add the following code to the f
 	"loopfunc" 	: true,
 ```
 
+In the last step to fixing the code, we’re going to disable the “defined but never used” warning. This error is coming up to help get rid of potentially useless code. To prevent this warning, we can set the value of the “unused” option to false which will ignore all unused code.
+
 ### Step 6
 
 Go into the .jshintrc file and next to “unused” change the value to “false”. It should look like this:
