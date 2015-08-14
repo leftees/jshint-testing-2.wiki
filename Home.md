@@ -2,15 +2,23 @@
 
 Initially when analyzing the code in these files, Code Climate found 6 different style warnings. Below are the steps to fix the code.
 
-Step 1) Fork the following repository on Github: https://github.com/jonathancadepowers/JSHint-Testing
+### Step 1
 
-Step 2) Open the file with a text editor.
+Fork the following repository on Github: https://github.com/jonathancadepowers/JSHint-Testing
 
-Step 3) View the .jshintrc file, as well as the test.js file side by side. These are the two files that you will be working with today to fix the code.
+### Step 2
+
+Open the file with a text editor.
+
+### Step 3
+
+View the .jshintrc file, as well as the test.js file side by side. These are the two files that you will be working with today to fix the code.
 
 In order to disable the “is not defined warnings”, you’ll need to define globals in the .jshintrc file. This warning is popping up because some options, such as “undef”, need to know whether you’re using global variables defined somewhere outside of the current file. By providing the “globals” option in the configuration file, we’ll be able to set the value to true and the warning will no longer pop up.
 
-Step 4) In the .jshintrc file, add the following code at the bottom: 
+### Step 4
+
+In the .jshintrc file, add the following code at the bottom: 
 ``` 
 	"globals"	:  {
    		"myAwesomeFunction": true,
@@ -20,13 +28,17 @@ Step 4) In the .jshintrc file, add the following code at the bottom:
 
 Next, we’re going to disable the “Don’t make functions within a loop warning”. Defining loops within functions can lead to bugs. To tolerate functions being defined within a loop we’ll want to add the “loopfunc” option to the .jshintrc file, and set the value to true. 
 
-Step 5) To do this, go back into the .jshintrc file, and add the following code to the file:
+### Step 5
+
+To do this, go back into the .jshintrc file, and add the following code to the file:
 
 ```	
 	"loopfunc" 	: true,
 ```
 
-Step 6) Go into the .jshintrc file and next to “unused” change the value to “false”. It should look like this:
+### Step 6
+
+Go into the .jshintrc file and next to “unused” change the value to “false”. It should look like this:
 
 ```
 	"unused"	:  false,
@@ -34,9 +46,13 @@ Step 6) Go into the .jshintrc file and next to “unused” change the value to 
 
 Now that we've made those changes let's run the code in Code Climate to make sure there it's error free!
 
-Step 7) Push the file up to the repo.
+### Step 7
 
-Step 8) Go to Code Climate and refresh the page. In the upper right hand corner, you should see the SHA. Click the "refresh" button next to the SHA to manually trigger a new analysis.
+Push the file up to the repo.
+
+### Step 8
+
+Go to Code Climate and refresh the page. In the upper right hand corner, you should see the SHA. Click the "refresh" button next to the SHA to manually trigger a new analysis.
 
 
 
