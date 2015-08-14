@@ -32,7 +32,7 @@ In the .jshintrc file, add the following code at the bottom:
 
 ### Step 5
 
-Next, we’re going to disable the “Don’t make functions within a loop warning”. Defining functions within loops can lead to bugs. To tolerate functions being defined within a loop we’ll want to add the “loopfunc” option to the .jshintrc file, and set the value to true. 
+Next, we’re going to disable the “Don’t make functions within a loop” warning. Defining functions within loops can lead to bugs. To tolerate functions being defined within a loop we’ll want to add the “loopfunc” option to the .jshintrc file, and set the value to true. 
 
 To do this, go back into the .jshintrc file, and add the following code to the file:
 
