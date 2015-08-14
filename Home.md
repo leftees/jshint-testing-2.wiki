@@ -14,7 +14,7 @@ Open the file with a text editor.
 
 View the .jshintrc file, as well as the test.js file side by side. These are the two files that you will be working with today to fix the code.
 
-In order to disable the “is not defined warnings”, you’ll need to define globals in the .jshintrc file. This warning is popping up because some options, such as “undef”, need to know whether you’re using global variables defined somewhere outside of the current file. By providing the “globals” option in the configuration file, we’ll be able to set the value to true and the warning will no longer pop up.
+In order to disable the “is not defined warnings”, you’ll need to define globals in the .jshintrc file. This warning is popping up because some options, such as “undef”, need to know whether you’re using global variables defined somewhere outside of the current file. By providing the “globals” option in the configuration file, we’ll be able to list variables we want ignored.
 
 ### Step 4
 
