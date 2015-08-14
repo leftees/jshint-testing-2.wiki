@@ -1,6 +1,35 @@
-# hi there
+# Take Home Test
 
+Initially when analyzing the code in these files, Code Climate found 6 different style warnings. Below are the steps to fix the code.
+
+Step 1) Fork the following repository on Github: https://github.com/jonathancadepowers/JSHint-Testing
+
+Step 2) Open the file with a text editor.
+
+Step 3) View the .jshintrc file, as well as the test.js file side by side. These are the two files that you will be working with today to fix the code.
+
+In order to disable the “is not defined warnings”, you’ll need to define globals in the .jshintrc file. This warning is popping up because some options, such as “undef”, need to know whether you’re using global variables defined somewhere outside of the current file. By providing the “globals” option in the configuration file, we’ll be able to set the value to true and the warning will no longer pop up.
+
+Step 4) In the .jshintrc file, add the following code at the bottom: 
 ``` 
-i'm markdown also
+	"globals"	:  {
+   		"myAwesomeFunction": true,
+   		"myReallyAwesomeFunction": true
+  	}
+```
+
+Next, we’re going to disable the “Don’t make functions within a loop warning”. Defining loops within functions can lead to bugs. To tolerate functions being defined within a loop we’ll want to add the “loopfunc” option to the .jshintrc file, and set the value to true. 
+
+Step 5) To do this, go back into the .jshintrc file, and add the following code to the file:
+
+```	
+	"loopfunc" 	: true,
+```
+
+Step 6) Go into the .jshintrc file and next to “unused” change the value to “false”. It should look like this:
 
 ```
+	"unused"	:  false,
+```
+
+
