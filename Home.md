@@ -44,7 +44,7 @@ To do this, go back into the .jshintrc file, and add the following code to the f
 
 ### Step 6
 
-In the last step to fixing the code, we’re going to disable the “defined but never used” warning. This error is coming up to help get rid of potentially useless code. To prevent this warning, we can set the value of the “unused” option to false which will ignore all unused code.
+In the last step, we’re going to disable the “defined but never used” warning. This error is coming up to help get rid of potentially useless code. To prevent this warning, we can set the value of the “unused” option to false which will ignore all unused code.
 
 Go into the .jshintrc file and next to “unused” change the value to “false”. It should look like this:
 
@@ -52,7 +52,9 @@ Go into the .jshintrc file and next to “unused” change the value to “false
 	"unused"	:  false,
 ```
 
+
 Now that we've made those changes let's run the code in Code Climate to make sure that it's error free!
+
 
 ### Step 7
 
